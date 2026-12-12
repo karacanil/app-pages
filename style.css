@@ -37,3 +37,10 @@ nav.top { font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; 
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; margin: 1rem 0; }
 .card h2 { margin-top: 0; }
 footer { margin-top: 2.5rem; padding-top: 0.8rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+.hero { display: flex; gap: 1rem; align-items: center; margin-top: 1rem; }
+.hero .icon { border-radius: 20px; flex: none; }
+.hero h1 { margin: 0; }
+.lead { margin: 0.25rem 0 0; color: var(--muted); }
+.badge img { display: block; height: 50px; width: auto; }
+.shots { display: flex; gap: 0.75rem; overflow-x: auto; padding: 0.5rem 0 1rem; scroll-snap-type: x mandatory; }
+.shots img { width: 11.5rem; height: auto; border-radius: 14px; border: 1px solid var(--line); scroll-snap-align: start; flex: none; }
